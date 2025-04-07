@@ -1,54 +1,117 @@
-    Vehicle Management Service 
+# Vehicle Management Service
 
-**Login**
+This project is a comprehensive desktop-based **Vehicle Management System** developed using **JavaFX (SceneBuilder)**, **Hibernate ORM**, and **MySQL**. It supports **CRUD operations** for managing customers, vehicles, appointments, services, mechanics, sales representatives, and payments.
 
+---
 
-**Home**
+## **Login**
+- FXML-based UI created using SceneBuilder.
+- Authenticates users before accessing the application.
 
+---
 
+## **Home**
+- Main dashboard for navigating to different modules.
+- Displays key insights *Uppcoming Appointments, QuickActions, Notification*
 
-**Customer**
-Create Table for Customer in sql
-Use Procedure for CRUD
-Use SceneBuilder for creating fxml file UI
-Use Hibernate to connect with database
+---
 
-**Vehicle**
-Create Table for Vehicle in sql
-Use Procedure for CRUD
-Select the particular customer to add the vehicle for the customer
-Use SceneBuilder for creating fxml file UI
-Use Hibernate to connect with database
+## **Customer Module**
+- **Database**
+  - Create a `Customer` table in SQL.
+- **CRUD Operations**
+  - Use stored procedures for Create, Read, Update, and Delete operations.
+- **UI**
+  - Design FXML UI using SceneBuilder.
+- **Database Connection**
+  - Connect via Hibernate.
 
-**Appointment**
-Create table for Appointment 
-Use Procedure For CRUD
-Select the particular customer to book the appointment for them  
-Use SceneBuilder for creating fxml files UI
-Use Hibernate to connect with database
+---
 
-**Service**
-Create Table for Service
-Use Procedure For CRUD
-Select the particular customer to book the service for them  
-Select the particular appointment to book the service for them 
-Use SceneBuilder for creating fxml files UI
-Use Hibernate to connect with database
+## **Vehicle Module**
+- **Database**
+  - Create a `Vehicle` table in SQL.
+- **CRUD Operations**
+  - Use stored procedures for all operations.
+- **Features**
+  - Link vehicles to a selected customer.
+- **UI**
+  - Design with SceneBuilder.
+- **Database Connection**
+  - Integrate using Hibernate.
 
-**Mechanic**
-Create Table for Mechanic
-Use Procedure For CRUD
-Use SceneBuilder for creating fxml files UI
-Use Hibernate to connect with database
+---
 
-**Sales Represtative**
-Create Table for Sales represntative
-Use Procedure For CRUD
-Use SceneBuilder for creating fxml files UI
-Use Hibernate to connect with database
+## **Appointment Module**
+- **Database**
+  - Create an `Appointment` table.
+- **CRUD Operations**
+  - Use stored procedures.
+- **Features**
+  - Select a customer to book an appointment.
+- **UI**
+  - Design FXML UI via SceneBuilder.
+- **Database Connection**
+  - Hibernate-based integration.
 
-**Payment **
+---
 
+## **Service Module**
+- **Database**
+  - Create a `Service` table.
+- **CRUD Operations**
+  - Implement using procedures.
+- **Features**
+  - Book service for a specific customer.
+  - Assign service to a particular appointment.
+- **UI**
+  - Create with SceneBuilder.
+- **Database Connection**
+  - Use Hibernate.
 
+---
 
-**View Report**
+## **Mechanic Module**
+- **Database**
+  - Create a `Mechanic` table.
+- **CRUD Operations**
+  - Implement using procedures.
+- **UI**
+  - Develop using SceneBuilder.
+- **Database Connection**
+  - Hibernate-enabled.
+
+---
+
+## **Sales Representative Module**
+- **Database**
+  - Create a `SalesRepresentative` table.
+- **CRUD Operations**
+  - Use SQL procedures.
+- **UI**
+  - Design with SceneBuilder.
+- **Database Connection**
+  - Hibernate integration.
+
+---
+
+## **Payment Module**
+- **Database**
+  - *Create Payment Table*
+- **Functionality**
+  - Process and manage payments
+    download process Invoice.
+- **UI**
+  - FXML with SceneBuilder.
+- **Database Connection**
+  - Hibernate-based.
+
+---
+
+## **View Reports**
+- Generate reports based on:
+  - Customer details
+  - Appointments
+  - Services
+  - Payments
+- Use JavaFX TableViews and download csv for display.
