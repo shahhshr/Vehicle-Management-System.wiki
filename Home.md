@@ -345,7 +345,7 @@ Combined customer-vehicle-service searches
 
 ****Key Business Processes Supported****
 
-Inventory Management:
+**Inventory Management:**
 
 Stock level monitoring
 
@@ -353,7 +353,7 @@ Automatic low stock alerts
 
 Supplier tracking
 
-Customer-Vehicle Relationship:
+**Customer-Vehicle Relationship:**
 
 Complete customer profiles
 
@@ -361,7 +361,7 @@ Multiple vehicles per customer
 
 Service history tracking
 
-Service Workflow:
+**Service Workflow:**
 
 Appointment scheduling
 
@@ -371,7 +371,7 @@ Mechanic assignment
 
 Cost calculation
 
-User Management:
+**User Management:**
 
 Role-based access control
 
