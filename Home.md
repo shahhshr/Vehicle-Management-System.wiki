@@ -24,8 +24,40 @@ Pre-populated admin and sales rep accounts
 ---
 
 ## **Home**
+The Home Dashboard serves as the central hub of the Vehicle Management System, providing quick access to all modules and displaying critical business insights at a glance. Designed with usability in mind, it offers both navigation and real-time operational data.
+
+Dashboard Components
+**1. Navigation Panel**
 - Main dashboard for navigating to different modules.
+
+Customers
+
+Vehicles
+
+Inventory
+
+Appointments
+
+Services
+
+Mechanics
+
+Sales Representatives
+
+Payments
+
+Reports
+
+**User Controls:**
+
+Profile settings
+
+Logout button
+
+Role-based menu items (admin vs sales rep views)
+
 - Displays key insights *Uppcoming Appointments, QuickActions, Notification*
+
 
 ---
 
