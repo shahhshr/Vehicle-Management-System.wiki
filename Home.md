@@ -27,6 +27,7 @@ Pre-populated admin and sales rep accounts
 The Home Dashboard serves as the central hub of the Vehicle Management System, providing quick access to all modules and displaying critical business insights at a glance. Designed with usability in mind, it offers both navigation and real-time operational data.
 
 Dashboard Components
+
 **1. Navigation Panel**
 - Main dashboard for navigating to different modules.
 
