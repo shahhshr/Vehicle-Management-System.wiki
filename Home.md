@@ -307,15 +307,15 @@ Get_Inventory: Retrieves single item
 
 Get_Low_Stock_Items: Returns items below threshold
 
-Function:
+**Function:**
 
 Inventory_Exists: Checks if item exists
 
-Trigger:
+**Trigger:**
 
 Low_Stock_Alert: Automatically detects and notifies when stock falls below minimum threshold
 
-Cursor:
+**Cursor:**
 Search_Inventory: Enables flexible searching across multiple fields
 
 - **Functionality**
